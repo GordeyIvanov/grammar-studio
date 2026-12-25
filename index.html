@@ -3,32 +3,34 @@
 
 :root{--bg:#f4f6f7;--ink:#192b33;--muted:#627780;--accent:#087f80;--line:#d5e1e2;--green:#19754d;--surface:#fff;--nav:white}
 header{border-bottom:1px solid var(--line);color:var(--ink);padding:13px max(4%,calc((100vw - 1060px)/2))}.logo span{color:var(--accent)}.nav button{color:var(--muted);border:0;background:transparent}.nav button.active{background:#d9f3f0;color:#076767}main{max-width:1060px;padding:24px 4% 36px}.hero{background:white;color:var(--ink);border:1px solid var(--line);grid-template-columns:1.4fr 1fr;padding:24px;border-radius:16px}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.hero p{color:var(--muted)}.hero .progress{background:#edf8f7;border-color:#d7eeed}.eyebrow{color:var(--accent)}.bar{background:#dce8e9}.bar span{background:var(--accent)}.btn.light{color:white;background:var(--accent)}.badge{background:#e1f2f0;color:#087575}.badge.b{background:#efe8fa;color:#664198}.qbar span{background:var(--accent)}.examples li{background:#eff7f6}.choice:hover:not(:disabled){border-color:var(--accent);background:#eff8f7}.filter.active{background:#d2efeb;color:#035b59;border-color:#86c7be}.filters{align-items:center}.filter{border-radius:18px;font-size:.9rem;padding:6px 13px}.panel{border-radius:12px}.label{font-size:.9rem;color:var(--muted);font-weight:600;margin:15px 0 7px}.mode{border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink);padding:18px;text-align:left;display:grid;gap:5px;min-height:104px;font-weight:700}.mode span{font-weight:400;color:var(--muted);font-size:.9rem}.mode:hover,.mode.active{border-color:var(--accent);background:#edf8f7}.modegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.countgrid{display:flex;gap:24px;flex-wrap:wrap}.countgrid strong{font-size:1.5rem;display:block}.countgrid span{font-size:.9rem;color:var(--muted)}.catalog{display:grid;gap:8px}.entry{padding:16px;background:white;border:1px solid var(--line);border-radius:12px}.entry h3{margin:5px 0 10px;font-size:1.1rem}.entry .row{align-items:center}.tinybtn{font:inherit;font-size:.85rem;padding:7px 10px;border-radius:7px;color:var(--accent);border:1px solid var(--line);background:white;cursor:pointer}.tinybtn.on{color:var(--green);background:#e6f5ed;border-color:#a6dac0}.textinput{border:1px solid var(--line);background:white;padding:14px;width:100%;border-radius:9px;margin-bottom:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.empty{padding:20px}.stat strong{font-size:1.5rem}.cardface{background:#eff8f7;border:1px solid #d8efec;padding:25px 18px;border-radius:12px;min-height:140px;text-align:center;display:grid;place-items:center}.cardface p{margin:0}.topicrow{display:flex;flex-wrap:wrap;gap:6px}.muted{color:var(--muted)}@media(max-width:680px){.modegrid{grid-template-columns:1fr}.mode{min-height:70px;padding:12px}.hero{grid-template-columns:1fr}header{padding:12px 4%}.nav button{padding:9px;font-size:.9rem}.stat-grid{grid-template-columns:1fr 1fr}.countgrid{gap:18px}.panel{padding:18px}}.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.header-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}.offline-badge{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;line-height:1.3;color:#805500;background:#fff3d1;border:1px solid #efd38a;border-radius:999px;padding:3px 10px;white-space:nowrap}.offline-badge[hidden],.install-btn[hidden]{display:none}.offline-dot{width:7px;height:7px;border-radius:50%;background:#d98a00}.install-btn{font-size:.875rem;font-weight:650;color:var(--accent);background:#edf8f7;border:1px solid #b9e0db;border-radius:9px;padding:8px 13px;white-space:nowrap}.install-btn:hover{background:#dff3f0}@media(max-width:680px){.header-right{width:100%;flex-direction:column;align-items:stretch;gap:8px}.nav{order:1}.install-btn{order:2;width:100%}}
-</style></head><body><header><div class="brand"><div class="logo">Grammar<span>Studio</span></div><span class="offline-badge" id="offlineBadge" role="status" title="Нет подключения к интернету. Сайт продолжает работать, прогресс сохраняется на устройстве." hidden><span class="offline-dot" aria-hidden="true"></span>Офлайн</span></div><div class="header-right"><button class="install-btn" id="installBtn" type="button" hidden>Установить приложение</button><nav class="nav" aria-label="Навигация"><button data-view="learn">Учить</button><button data-view="catalog">Все темы</button><button data-view="stats">Статистика</button></nav></div></header><main id="app"></main><script>
+[hidden]{display:none!important}.nav button{display:inline-flex;align-items:center;gap:6px}.nav-avatar{width:18px;height:18px;border-radius:50%;object-fit:cover;flex:none}.nav-name{max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.account-head{display:flex;gap:14px;align-items:flex-start}.g-icon{width:38px;height:38px;flex:none;display:block}.g-icon svg{width:100%;height:100%;display:block}.google-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#1f1f1f;border:1px solid #c9d1d6;border-radius:9px;padding:11px 18px;font-weight:650}.google-btn:hover:not(:disabled){background:#f5f8f8;border-color:#aab7bd}.google-btn:disabled{opacity:.65;cursor:wait}.google-btn svg{width:20px;height:20px;flex:none}.account-points{margin:16px 0 0;padding-left:20px;color:var(--muted)}.account-points li{margin:4px 0}.account-profile{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.account-profile .who{flex:1;min-width:150px}.account-profile .who strong{display:block;font-size:1.1rem;line-height:1.3;overflow-wrap:anywhere}.avatar-wrap{position:relative;width:56px;height:56px;flex:none;display:inline-grid;place-items:center}.avatar{width:56px;height:56px;border-radius:50%;display:inline-grid;place-items:center;background:#d9f3f0;color:#076767;font-weight:800;font-size:1.35rem;flex:none}.avatar-img{position:absolute;inset:0;object-fit:cover}.sync-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.sync-status{display:flex;align-items:center;gap:8px;flex:1;min-width:220px;font-size:.95rem}.sync-dot{width:9px;height:9px;border-radius:50%;background:#9fb0b5;flex:none}.sync-dot.ok{background:var(--green)}.sync-dot.busy{background:#d98a00}.sync-dot.err{background:#c0392b}.setup-box{background:#fff8e8;border:1px solid #f0dca8;border-radius:12px;padding:16px;margin-top:16px}.setup-box h3{margin:0 0 8px;font-size:1.05rem}.setup-box summary{cursor:pointer;font-weight:650;color:#7a5a00}.setup-box ol{margin:8px 0 12px;padding-left:20px}.setup-box li{margin:5px 0;font-size:.92rem}.setup-box code{background:#fff;border:1px solid #ead9ae;border-radius:4px;padding:1px 5px;font-size:.85em;word-break:break-all}.setup-input{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.setup-input input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fff}.account-note{margin:12px 0 0}.account-note:empty{display:none}
+</style></head><body><header><div class="brand"><div class="logo">Grammar<span>Studio</span></div><span class="offline-badge" id="offlineBadge" role="status" title="Нет подключения к интернету. Сайт продолжает работать, прогресс сохраняется на устройстве." hidden><span class="offline-dot" aria-hidden="true"></span>Офлайн</span></div><div class="header-right"><button class="install-btn" id="installBtn" type="button" hidden>Установить приложение</button><nav class="nav" aria-label="Навигация"><button data-view="learn">Учить</button><button data-view="catalog">Все темы</button><button data-view="stats">Статистика</button><button data-view="account" id="accountNav">Войти</button></nav></div></header><main id="app"></main><script>
 const lessons=[{"id":1,"level":"A1","title":"Be: am / is / are","rule":"Глагол be связывает предмет с качеством, профессией или местом. I am; he/she/it is; we/you/they are. Отрицание: not после be. Вопрос: be перед подлежащим.","examples":["I am a student. — Я студент.","She is not at home. — Она не дома.","Are they ready? — Они готовы?"],"qs":[{"id":"0-0","q":"My city ___ beautiful.","a":"is","options":["is","are","am"],"why":"City — it, поэтому is."},{"id":"0-1","q":"___ you tired?","a":"Are","options":["Are","Do","Is"],"why":"Вопрос с be начинается с are."},{"id":"0-2","q":"I ___ not late.","a":"am","options":["am","is","do"],"why":"С I используем am."}]},{"id":2,"level":"A1","title":"Have / has","rule":"Have означает «иметь». С he/she/it употребляем has; в вопросе или отрицании после does — have.","examples":["Italy has beautiful views. — В Италии красивые виды.","They have a car. — У них есть машина.","Does the city have a park? — В городе есть парк?"],"qs":[{"id":"1-0","q":"The city ___ a large square.","a":"has","options":["has","have","haves"],"why":"City — третье лицо единственного числа."},{"id":"1-1","q":"Does she ___ a brother?","a":"have","options":["have","has","having"],"why":"После does глагол в начальной форме."},{"id":"1-2","q":"We ___ two dogs.","a":"have","options":["have","has","are"],"why":"We используется с have."}]},{"id":3,"level":"A1","title":"Личные и притяжательные местоимения","rule":"I, you, he, she, it, we, they — подлежащие. Me, him, her, us, them — дополнения. My, your, his, her, its, our, their стоят перед существительным; mine, yours, his, hers, ours, theirs заменяют его.","examples":["She loves her city. — Она любит свой город.","He called me. — Он позвонил мне.","This book is mine. — Эта книга моя."],"qs":[{"id":"2-0","q":"Anna likes ___ school.","a":"her","options":["her","she","hers"],"why":"Перед существительным нужен her."},{"id":"2-1","q":"Please help ___.","a":"me","options":["me","I","my"],"why":"После help нужен объектный падеж."},{"id":"2-2","q":"This pen is ___.","a":"mine","options":["mine","my","I"],"why":"Mine заменяет my pen."}]},{"id":4,"level":"A1","title":"Артикли a / an / the","rule":"A/an перед исчисляемым существительным единственного числа, когда предмет не определён. An перед гласным звуком. The — конкретный известный предмет. Для общих понятий во множественном числе артикль часто не нужен.","examples":["I saw a dog. The dog was black.","She is an engineer. — Она инженер.","Water is important. — Вода важна."],"qs":[{"id":"3-0","q":"He is ___ honest man.","a":"an","options":["an","a","the"],"why":"Honest начинается с гласного звука, h немая."},{"id":"3-1","q":"I bought a book. ___ book is interesting.","a":"The","options":["The","A","An"],"why":"Книга уже упомянута."},{"id":"3-2","q":"___ cats are mammals. (В общем)","a":"Без артикля","options":["Без артикля","The","A"],"why":"Обобщение во множественном числе."}]},{"id":5,"level":"A1","title":"Множественное число","rule":"Чаще всего noun + s. После s, sh, ch, x, z — es. После согласной + y: ies. Некоторые формы неправильные: child → children, person → people.","examples":["one box — two boxes","one city — many cities","one child — three children"],"qs":[{"id":"4-0","q":"Two ___ are playing.","a":"children","options":["children","childs","child"],"why":"Неправильное множественное число child."},{"id":"4-1","q":"Many ___ have parks.","a":"cities","options":["cities","citys","cityes"],"why":"Согласная + y превращается в ies."},{"id":"4-2","q":"Three ___.","a":"boxes","options":["boxes","boxs","boxies"],"why":"После x добавляем es."}]},{"id":6,"level":"A1","title":"This / that / these / those","rule":"This — этот рядом; that — тот вдали. These — эти рядом; those — те вдали.","examples":["This is my bag. — Это моя сумка.","Those are mountains. — Вон те горы.","These shoes are new. — Эти туфли новые."],"qs":[{"id":"5-0","q":"___ apples here are red.","a":"These","options":["These","This","That"],"why":"Близко и множественное число."},{"id":"5-1","q":"___ building over there is old.","a":"That","options":["That","These","Those"],"why":"Далеко, единственное число."},{"id":"5-2","q":"___ books over there are mine.","a":"Those","options":["Those","That","This"],"why":"Далеко, множественное число."}]},{"id":7,"level":"A1","title":"There is / There are","rule":"Используй для сообщения о наличии. There is + единственное или неисчисляемое существительное; there are + множественное.","examples":["There is a park near my house.","There are two shops on this street.","Is there any milk? — Есть молоко?"],"qs":[{"id":"6-0","q":"There ___ a library here.","a":"is","options":["is","are","have"],"why":"Одна библиотека."},{"id":"6-1","q":"There ___ three students.","a":"are","options":["are","is","has"],"why":"Множественное число."},{"id":"6-2","q":"___ there any water?","a":"Is","options":["Is","Are","Do"],"why":"Water неисчисляемое, is."}]},{"id":8,"level":"A1","title":"Present Simple","rule":"Привычки, факты, расписание. I/you/we/they + V; he/she/it + V-s/es. Отрицание don't/doesn't + V, вопрос Do/Does + subject + V.","examples":["I study every day. — Я учусь каждый день.","She goes to school. — Она ходит в школу.","Does he work here? — Он здесь работает?"],"qs":[{"id":"7-0","q":"She ___ English every day.","a":"studies","options":["studies","study","studying"],"why":"She требует -s: study → studies."},{"id":"7-1","q":"He doesn't ___ coffee.","a":"drink","options":["drink","drinks","drinking"],"why":"После doesn't используется V1."},{"id":"7-2","q":"___ they live in Almaty?","a":"Do","options":["Do","Does","Are"],"why":"Вопрос с they и обычным глаголом — Do."}]},{"id":9,"level":"A1","title":"Present Continuous","rule":"Действие сейчас или временная ситуация. am/is/are + V-ing. Обычно не употребляется со stative verbs: know, like, understand.","examples":["I am studying now. — Я сейчас учусь.","She is staying with friends this week.","Are you listening? — Ты слушаешь?"],"qs":[{"id":"8-0","q":"Look! It ___.","a":"is raining","options":["is raining","rains","rain"],"why":"Действие происходит прямо сейчас."},{"id":"8-1","q":"They ___ watching TV now.","a":"are","options":["are","is","do"],"why":"They сочетается с are."},{"id":"8-2","q":"I ___ the answer. (знаю)","a":"know","options":["know","am knowing","knows"],"why":"Know — глагол состояния."}]},{"id":10,"level":"A1","title":"Вопросы и отрицания","rule":"В вопросах с обычными глаголами в Present Simple используем do/does, в Past Simple — did. Если уже есть be или модальный глагол, не добавляем do. Wh-слово стоит первым.","examples":["Where do you live? — Где ты живёшь?","Why is she sad? — Почему ей грустно?","I didn't go. — Я не пошёл."],"qs":[{"id":"9-0","q":"Where ___ he work?","a":"does","options":["does","is","do"],"why":"Work — обычный глагол, he → does."},{"id":"9-1","q":"Why ___ they late?","a":"are","options":["are","do","does"],"why":"Здесь сказуемое be."},{"id":"9-2","q":"Did you ___ yesterday?","a":"study","options":["study","studied","studies"],"why":"После did используется начальная форма."}]},{"id":11,"level":"A1","title":"Some / any / much / many","rule":"Many с исчисляемыми во множественном числе, much с неисчисляемыми. Some обычно в утверждениях, any в вопросах и отрицаниях. A lot of подходит обоим типам.","examples":["There are many beautiful views.","I don't have much money.","Do you have any water?"],"qs":[{"id":"10-0","q":"How ___ books do you have?","a":"many","options":["many","much","any"],"why":"Books можно посчитать."},{"id":"10-1","q":"We don't have ___ time.","a":"much","options":["much","many","some"],"why":"Time неисчисляемое."},{"id":"10-2","q":"There are ___ apples on the desk.","a":"some","options":["some","any","much"],"why":"Утверждение с исчисляемым множественным."}]},{"id":12,"level":"A1","title":"Предлоги времени и места","rule":"At — точное время/точка, on — день/поверхность, in — месяц, год, период/внутри пространства.","examples":["at 7 o'clock — в 7 часов","on Monday — в понедельник","in December — в декабре"],"qs":[{"id":"11-0","q":"I wake up ___ 7 a.m.","a":"at","options":["at","on","in"],"why":"Точное время → at."},{"id":"11-1","q":"We met ___ Monday.","a":"on","options":["on","in","at"],"why":"День недели → on."},{"id":"11-2","q":"The keys are ___ the bag.","a":"in","options":["in","at","on"],"why":"Ключи внутри сумки."}]},{"id":13,"level":"A2","title":"Past Simple","rule":"Завершённые события в прошлом. V2: worked, went, saw. Did not/didn't + V1; вопрос Did + subject + V1.","examples":["I visited Italy last year.","We went to school yesterday.","Did you see him? — Ты его видел?"],"qs":[{"id":"12-0","q":"She ___ home yesterday.","a":"went","options":["went","goes","has gone"],"why":"Yesterday указывает на завершённое прошлое."},{"id":"12-1","q":"They didn't ___ the game.","a":"win","options":["win","won","winning"],"why":"После didn't используется V1."},{"id":"12-2","q":"___ you call yesterday?","a":"Did","options":["Did","Do","Have"],"why":"Завершённое время → Did."}]},{"id":14,"level":"A2","title":"Past Continuous","rule":"Действие в процессе в определённый момент прошлого. Was/were + V-ing. Часто фон для Past Simple.","examples":["I was reading at 8 yesterday.","While we were walking, it started to rain.","Were they sleeping? — Они спали?"],"qs":[{"id":"13-0","q":"I ___ when you called.","a":"was studying","options":["was studying","studies","am studying"],"why":"Процесс в момент звонка."},{"id":"13-1","q":"They ___ waiting at 5 yesterday.","a":"were","options":["were","was","are"],"why":"They → were."},{"id":"13-2","q":"While she was cooking, the phone ___.","a":"rang","options":["rang","rings","has rung"],"why":"Короткое завершённое действие в прошлом."}]},{"id":15,"level":"A2","title":"Future: will / going to","rule":"Will + V1 — решение сейчас, обещание, прогноз. Be going to + V1 — намерение или прогноз по очевидным признакам. Present Continuous — договорённость.","examples":["I'll help you. — Я помогу.","Look at the clouds! It's going to rain.","I'm meeting Anna tomorrow. — Мы договорились встретиться."],"qs":[{"id":"14-0","q":"I forgot to call. I ___ call now.","a":"will","options":["will","am going","called"],"why":"Спонтанное решение → will."},{"id":"14-1","q":"Look at those clouds! It ___ rain.","a":"is going to","options":["is going to","will to","is go to"],"why":"Очевидный признак → be going to."},{"id":"14-2","q":"We ___ meeting him at six. (договорились)","a":"are","options":["are","is","will"],"why":"Present Continuous для договорённости."}]},{"id":16,"level":"A2","title":"Present Perfect","rule":"Have/has + V3. Опыт без точной даты, результат сейчас, незавершённый период. Already, yet, ever, never, for, since. С yesterday/last year выбирай Past Simple.","examples":["I have visited Italy. — Я бывал в Италии.","She has lost her keys. — Ключи сейчас потеряны.","We have lived here since 2020. — Живём здесь с 2020."],"qs":[{"id":"15-0","q":"I ___ never seen snow.","a":"have","options":["have","has","did"],"why":"I + have + V3."},{"id":"15-1","q":"She has ___ her homework.","a":"finished","options":["finished","finish","finishing"],"why":"После has нужна V3."},{"id":"15-2","q":"We have lived here ___ 2020.","a":"since","options":["since","for","ago"],"why":"Since — точка начала."}]},{"id":17,"level":"A2","title":"Present Perfect vs Past Simple","rule":"Past Simple: завершённое прошлое с известным временем. Present Perfect: прошлое связано с настоящим, время не указано или период ещё продолжается.","examples":["I saw this movie yesterday.","I have seen this movie before.","Have you ever been to London?"],"qs":[{"id":"16-0","q":"I ___ him two days ago.","a":"saw","options":["saw","have seen","see"],"why":"Two days ago — законченный момент прошлого."},{"id":"16-1","q":"She ___ her keys; she can't open the door.","a":"has lost","options":["has lost","lose","was losing"],"why":"Важен результат сейчас."},{"id":"16-2","q":"___ you ever tried sushi?","a":"Have","options":["Have","Did","Are"],"why":"Ever спрашивает об опыте до настоящего."}]},{"id":18,"level":"A2","title":"Comparatives / superlatives","rule":"Короткий прилагательный: -er/-est; длинный: more/most. Than после сравнения; the перед превосходной формой. Good → better → best, bad → worse → worst.","examples":["Almaty is bigger than my town.","This is the most beautiful park.","Your English is better now."],"qs":[{"id":"17-0","q":"This book is ___ than mine.","a":"more interesting","options":["more interesting","interestinger","most interesting"],"why":"Длинное прилагательное → more."},{"id":"17-1","q":"He is the ___ player.","a":"best","options":["best","better","goodest"],"why":"Good → best."},{"id":"17-2","q":"This street is ___ than that one.","a":"cleaner","options":["cleaner","cleanest","more cleanest"],"why":"Сравнение двух улиц → cleaner."}]},{"id":19,"level":"A2","title":"Модальные глаголы","rule":"Can — способность/разрешение; could — способность в прошлом или вежливая просьба; must — необходимость; should — совет; may/might — возможность. После модального глагола только V1.","examples":["I can swim.","You should sleep more.","You must wear a seat belt."],"qs":[{"id":"18-0","q":"You should ___ more.","a":"study","options":["study","studies","to study"],"why":"После should начальная форма без to."},{"id":"18-1","q":"___ you help me, please?","a":"Could","options":["Could","Must to","Are"],"why":"Could используется для вежливой просьбы."},{"id":"18-2","q":"She ___ speak Chinese.","a":"can","options":["can","cans","can to"],"why":"Can не меняется после she."}]},{"id":20,"level":"A2","title":"Must / have to / don't have to","rule":"Must и have to выражают необходимость. Mustn't — запрещено; don't have to — не обязательно. Для прошлого обязательства had to.","examples":["You mustn't smoke here.","You don't have to come. — Приходить не обязательно.","I had to leave early yesterday."],"qs":[{"id":"19-0","q":"You ___ touch that wire. It's dangerous.","a":"mustn't","options":["mustn't","don't have to","can"],"why":"Запрет → mustn't."},{"id":"19-1","q":"It's optional. You ___ pay.","a":"don't have to","options":["don't have to","mustn't","must"],"why":"Необязательно ≠ запрещено."},{"id":"19-2","q":"Yesterday I ___ wake up early.","a":"had to","options":["had to","must","have to"],"why":"Прошлая необходимость → had to."}]},{"id":21,"level":"A2","title":"Gerund / infinitive","rule":"После enjoy, avoid, finish — V-ing; после want, decide, hope — to + V1. После предлогов — V-ing.","examples":["I enjoy learning English.","She decided to study abroad.","Thanks for helping me."],"qs":[{"id":"20-0","q":"I enjoy ___ books.","a":"reading","options":["reading","to read","read"],"why":"Enjoy + -ing."},{"id":"20-1","q":"He wants ___ a game.","a":"to create","options":["to create","creating","create"],"why":"Want + to-infinitive."},{"id":"20-2","q":"Thanks for ___ me.","a":"helping","options":["helping","to help","help"],"why":"После предлога for нужен -ing."}]},{"id":22,"level":"B1","title":"Present Perfect Continuous","rule":"Have/has been + V-ing, длительность процесса до настоящего. Present Perfect Simple часто подчёркивает завершённый результат.","examples":["I've been studying for two hours.","She has been working all day.","I have written three pages. — Результат."],"qs":[{"id":"21-0","q":"I ___ English for two hours and I'm still studying.","a":"have been learning","options":["have been learning","learned","am learn"],"why":"Процесс длится до настоящего."},{"id":"21-1","q":"She has ___ waiting since noon.","a":"been","options":["been","be","being"],"why":"Has been + -ing."},{"id":"21-2","q":"I ___ three lessons today. (результат)","a":"have finished","options":["have finished","have been finishing","am finishing"],"why":"Счёт завершённых действий → Perfect Simple."}]},{"id":23,"level":"B1","title":"Past Perfect","rule":"Had + V3 обозначает более раннее событие до другого момента прошлого. Позднее действие часто в Past Simple.","examples":["When I arrived, the train had left.","She had finished before the lesson started.","I hadn't seen him before that day."],"qs":[{"id":"22-0","q":"When I arrived, they ___ already left.","a":"had","options":["had","have","were"],"why":"Уход произошёл раньше другого прошлого события."},{"id":"22-1","q":"She had ___ dinner before 7.","a":"eaten","options":["eaten","ate","eat"],"why":"Had + V3."},{"id":"22-2","q":"He ___ his homework before he went out.","a":"had done","options":["had done","has done","does"],"why":"Работа выполнена до другого действия в прошлом."}]},{"id":24,"level":"B1","title":"First and zero conditional","rule":"Zero: if + Present Simple, Present Simple — закономерность. First: if + Present Simple, will + V1 — реальная будущая возможность.","examples":["If you heat ice, it melts.","If I study, I will pass.","If it rains, we'll stay home."],"qs":[{"id":"23-0","q":"If you heat water to 100°C at sea level, it ___.","a":"boils","options":["boils","will to boil","boiled"],"why":"Общая закономерность → Present Simple."},{"id":"23-1","q":"If she ___ tomorrow, we'll meet.","a":"comes","options":["comes","will come","came"],"why":"В условной части type 1 → Present Simple."},{"id":"23-2","q":"If I finish early, I ___ you.","a":"will call","options":["will call","called","calling"],"why":"В результате First Conditional → will."}]},{"id":25,"level":"B1","title":"Second conditional","rule":"If + Past Simple, would + V1 — воображаемая ситуация в настоящем или будущем. Were с I/he/she часто используется в гипотетическом условии.","examples":["If I had money, I would travel.","If I were you, I would study.","What would you do if you won?"],"qs":[{"id":"24-0","q":"If I ___ rich, I would travel.","a":"were","options":["were","am","will be"],"why":"Гипотетическое условие → Past Simple/were."},{"id":"24-1","q":"If she knew, she ___ help.","a":"would","options":["would","will","did"],"why":"Результат — would + V1."},{"id":"24-2","q":"What would you do if you ___ a million?","a":"won","options":["won","win","will win"],"why":"Гипотеза → Past Simple."}]},{"id":26,"level":"B1","title":"Passive voice","rule":"Be в нужном времени + V3. В пассиве важен объект действия; исполнителя можно указать через by.","examples":["English is spoken here.","The bridge was built in 1990.","The package will be delivered tomorrow."],"qs":[{"id":"25-0","q":"This book ___ written in 1990.","a":"was","options":["was","is","has"],"why":"Past Simple Passive: was + V3."},{"id":"25-1","q":"English ___ spoken worldwide.","a":"is","options":["is","does","has"],"why":"Present Simple Passive: is + V3."},{"id":"25-2","q":"The work will ___ finished tomorrow.","a":"be","options":["be","been","being"],"why":"Future Passive: will be + V3."}]},{"id":27,"level":"B1","title":"Relative clauses","rule":"Who — люди; which — вещи; that — люди/вещи в определительных предложениях; where — место. Неопределительные придаточные отделяются запятыми и не используют that.","examples":["The man who lives here is kind.","The book that I bought is great.","This is the place where we met."],"qs":[{"id":"26-0","q":"The woman ___ teaches us is nice.","a":"who","options":["who","where","which"],"why":"Who относится к человеку."},{"id":"26-1","q":"This is the city ___ I was born.","a":"where","options":["where","who","which"],"why":"Where относится к месту рождения."},{"id":"26-2","q":"My car, ___ is new, is blue.","a":"which","options":["which","that","who"],"why":"Неопределительное придаточное: which."}]},{"id":28,"level":"B1","title":"Reported speech","rule":"Передавая речь после said/told в прошлом, часто сдвигаем время назад: am → was, will → would, present → past. Tell требует адресата. В косвенных вопросах прямой порядок слов.","examples":["He said, “I'm tired.” → He said he was tired.","She told me she would come.","He asked where I lived."],"qs":[{"id":"27-0","q":"He said he ___ tired. (исходно: I am tired)","a":"was","options":["was","were","be"],"why":"Обычный сдвиг am → was."},{"id":"27-1","q":"She ___ me she was happy.","a":"told","options":["told","said","spoke"],"why":"Tell + получатель."},{"id":"27-2","q":"He asked where I ___. (исходно: Where do you live?)","a":"lived","options":["lived","did live","do live"],"why":"Косвенный вопрос: прямой порядок и сдвиг."}]},{"id":29,"level":"B2","title":"Third conditional","rule":"If + Past Perfect, would have + V3 — воображаемый результат уже завершённого прошлого.","examples":["If I had studied, I would have passed.","If we had left earlier, we would have arrived on time.","She would have called if she had known."],"qs":[{"id":"28-0","q":"If he ___ earlier, he would have caught the train.","a":"had left","options":["had left","left","would leave"],"why":"Прошлое нереальное условие → Past Perfect."},{"id":"28-1","q":"I would have ___ you if I had known.","a":"helped","options":["helped","help","helping"],"why":"Would have + V3."},{"id":"28-2","q":"If I had seen the sign, I ___ stopped.","a":"would have","options":["would have","will have","would"],"why":"Нереальный результат прошлого → would have + V3."}]},{"id":30,"level":"B2","title":"Future Perfect / Continuous","rule":"Future Continuous: will be + V-ing — процесс в будущем. Future Perfect: will have + V3 — завершение к будущему моменту.","examples":["At 8 tomorrow I'll be studying.","By Friday I'll have finished the project.","Will you be working tonight?"],"qs":[{"id":"29-0","q":"By Monday she ___ the report.","a":"will have finished","options":["will have finished","will be finishing","has finish"],"why":"К сроку уже завершено → Future Perfect."},{"id":"29-1","q":"At 9 tomorrow I ___ in class.","a":"will be sitting","options":["will be sitting","will have sat","sit"],"why":"Процесс в будущий момент."},{"id":"29-2","q":"The team will have ___ by noon.","a":"finished","options":["finished","finish","finishing"],"why":"Will have + V3."}]},{"id":31,"level":"B2","title":"Past Perfect Continuous","rule":"Had been + V-ing — процесс, продолжавшийся до точки в прошлом. От Past Perfect Simple отличается акцентом на длительности.","examples":["I had been working for two hours when he called.","She was tired because she had been running.","They had been waiting since 8."],"qs":[{"id":"30-0","q":"We ___ for an hour when the bus arrived.","a":"had been waiting","options":["had been waiting","have waited","will wait"],"why":"Длительный процесс до прошлого момента."},{"id":"30-1","q":"He was sweaty because he had been ___.","a":"running","options":["running","ran","run"],"why":"Had been + V-ing."},{"id":"30-2","q":"She had ___ studying for two hours before lunch.","a":"been","options":["been","being","be"],"why":"Конструкция had been + V-ing."}]},{"id":32,"level":"B2","title":"Modal verbs in the past","rule":"Must have + V3 — сильное предположение о прошлом; might have + V3 — возможно; can't have + V3 — невозможно; should have + V3 — сожаление/совет о прошлом.","examples":["He must have forgotten.","She might have missed the bus.","You should have called me."],"qs":[{"id":"31-0","q":"You ___ have told me. (следовало)","a":"should","options":["should","mustn't","can"],"why":"Should have + V3 — сожаление."},{"id":"31-1","q":"The lights are off. They ___ have left. (возможно)","a":"might","options":["might","should to","can to"],"why":"Might have выражает возможность."},{"id":"31-2","q":"He can't have ___ it; he wasn't there.","a":"seen","options":["seen","see","saw"],"why":"После have нужна V3."}]},{"id":33,"level":"B2","title":"Wish / if only","rule":"Wish + Past Simple — сожаление о настоящем; wish + Past Perfect — сожаление о прошлом; wish + would — желание изменить ситуацию/поведение.","examples":["I wish I spoke English fluently.","I wish I had studied harder yesterday.","I wish it would stop raining."],"qs":[{"id":"32-0","q":"I wish I ___ more free time now.","a":"had","options":["had","have","will have"],"why":"Нереальное настоящее → Past Simple."},{"id":"32-1","q":"I wish I ___ the ticket yesterday.","a":"had bought","options":["had bought","buy","would buy"],"why":"Сожаление о прошлом → Past Perfect."},{"id":"32-2","q":"I wish you ___ stop making noise.","a":"would","options":["would","will","have"],"why":"Желаем изменения поведения → would."}]},{"id":34,"level":"B2","title":"Mixed conditionals","rule":"Прошлое условие с результатом сейчас: if + Past Perfect, would + V1. Настоящее условие с результатом в прошлом: if + Past Simple, would have + V3.","examples":["If I had studied medicine, I would be a doctor now.","If I were more careful, I wouldn't have lost my phone.","If she had slept enough, she wouldn't be tired now."],"qs":[{"id":"33-0","q":"If I had slept more, I ___ tired now.","a":"wouldn't be","options":["wouldn't be","wouldn't have been","won't be"],"why":"Результат в настоящем → would + V1."},{"id":"33-1","q":"If he were more organized, he ___ the meeting yesterday.","a":"wouldn't have missed","options":["wouldn't have missed","won't miss","wouldn't miss"],"why":"Прошлый результат → would have + V3."},{"id":"33-2","q":"If she ___ earlier, she'd be here now.","a":"had left","options":["had left","leaves","will leave"],"why":"Нереальное прошлое условие → Past Perfect."}]}];
 const categoryFor=l=>[1,2,3,4,5,6,7].includes(l.id)?'Основы':[10,11,12,18,21].includes(l.id)?'Структура речи':[8,9,13,14,15,16,17,22,23,30,31].includes(l.id)?'Времена':[19,20,32].includes(l.id)?'Модальные':[24,25,29,34].includes(l.id)?'Условные':[26,27,28,33].includes(l.id)?'Предложения':'Другие темы';
 lessons.forEach(l=>l.category=categoryFor(l));const all=lessons.flatMap(l=>l.qs.map(q=>({...q,lesson:l.id,title:l.title,level:l.level,category:l.category})));const categories=['Все',...new Set(lessons.map(l=>l.category))];
 const KEY='grammarStudioV2', day=()=>Math.floor(Date.now()/86400000);
-const fresh=()=>({reviews:{},known:{},mine:{},attempted:0,correct:0});let state=fresh();try{let p=JSON.parse(localStorage.getItem(KEY));if(p)state=clean(p)}catch{}
+const fresh=()=>({reviews:{},known:{},mine:{},knownAt:{},mineAt:{},attempted:0,correct:0});let storageKey=KEY,state=fresh();try{let p=JSON.parse(localStorage.getItem(storageKey));if(p)state=clean(p)}catch{}
 let view='learn',lessonId=0,session=null,learn={list:'Все',level:'Все',topic:'Все',mode:'test'},cat={status:'Все',level:'Все',topic:'Все',query:''};const app=document.querySelector('#app'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function validCount(n){return Number.isFinite(n)&&n>=0?Math.min(1e9,Math.floor(n)):0}
-function clean(p){if(!p||typeof p!=='object')throw Error('Неверный формат');let out=fresh();for(let q of all){let r=p.reviews?.[q.id];if(r&&typeof r==='object')out.reviews[q.id]={streak:Math.min(4,validCount(r.streak)),due:validCount(r.due),last:Number.isFinite(r.last)?Math.floor(r.last):-1,attempts:validCount(r.attempts),errors:validCount(r.errors)};}
-for(let l of lessons){if(p.known?.[l.id]===true)out.known[l.id]=true;if(p.mine?.[l.id]===true)out.mine[l.id]=true}out.attempted=validCount(p.attempted);out.correct=Math.min(out.attempted,validCount(p.correct));return out}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
+function validTime(n){return Number.isFinite(n)&&n>=0?Math.floor(n):0}
+function clean(p){if(!p||typeof p!=='object')throw Error('Неверный формат');let out=fresh(),att=0,ok=0;for(let q of all){let r=p.reviews?.[q.id];if(r&&typeof r==='object'){let v={streak:Math.min(4,validCount(r.streak)),due:validCount(r.due),last:Number.isFinite(r.last)?Math.floor(r.last):-1,attempts:validCount(r.attempts),errors:validCount(r.errors),updatedAt:validTime(r.updatedAt)};out.reviews[q.id]=v;att+=v.attempts;ok+=Math.max(0,v.attempts-v.errors)}}
+for(let l of lessons){if(p.known?.[l.id]===true)out.known[l.id]=true;if(p.mine?.[l.id]===true)out.mine[l.id]=true;let ka=validTime(p.knownAt?.[l.id]),ma=validTime(p.mineAt?.[l.id]);if(ka)out.knownAt[l.id]=ka;if(ma)out.mineAt[l.id]=ma}out.attempted=validCount(att);out.correct=Math.min(out.attempted,validCount(ok));return out}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{}if(window.GSCloud)GSCloud.onProgressChanged()}
 const rev=q=>state.reviews[q.id]||{streak:0,due:0,last:-1,attempts:0,errors:0};
 function isKnown(l){return !!state.known[l.id]||l.qs.every(q=>rev(q).streak>=4)}
 function isDue(q){const r=rev(q);return !isKnown(lessons[q.lesson-1])&&r.streak<4&&(r.attempts===0||r.due<=day())}
 function errors(q){return rev(q).errors>0&&rev(q).streak<4}
-function record(q,ok){let r={...rev(q)},old=r.last;r.attempts++;state.attempted++;if(ok){state.correct++;if(old!==day())r.streak=Math.min(4,r.streak+1);r.due=day()+([0,1,3,7,3650][r.streak]);r.last=day()}else{r.errors++;r.streak=0;r.due=day();r.last=-1;delete state.known[q.lesson]}state.reviews[q.id]=r;save()}
+function record(q,ok){let r={...rev(q)},old=r.last,now=Date.now();r.attempts++;state.attempted++;if(ok){state.correct++;if(old!==day())r.streak=Math.min(4,r.streak+1);r.due=day()+([0,1,3,7,3650][r.streak]);r.last=day()}else{r.errors++;r.streak=0;r.due=day();r.last=-1;delete state.known[q.lesson];state.knownAt[q.lesson]=now}r.updatedAt=now;state.reviews[q.id]=r;save()}
 function shuffle(a){let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
 function badge(l){return '<span class="badge '+(l[0]==='B'?'b':'')+'">'+l+'</span>'}
 function go(v){view=v;session=null;lessonId=0;render();scrollTo(0,0)}
-function render(){document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===(view==='lesson'?'catalog':view)));if(view==='learn')learnUI();if(view==='catalog')catalog();if(view==='lesson')lessonUI();if(view==='stats')stats()}
+function render(){document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===(view==='lesson'?'catalog':view)));if(view==='learn')learnUI();if(view==='catalog')catalog();if(view==='lesson')lessonUI();if(view==='stats')stats();if(view==='account')accountUI();if(window.GSCloud)GSCloud.onViewChange()}
 function chips(id,vals,value){return '<div class="filters" id="'+id+'">'+vals.map(v=>'<button class="filter '+(v===value?'active':'')+'" data-value="'+esc(v)+'">'+esc(v)+'</button>').join('')+'</div>'}
 function bindChips(id,fn){document.querySelectorAll('#'+id+' [data-value]').forEach(b=>b.onclick=()=>fn(b.dataset.value))}
 function focusList(q,l){return (learn.level==='Все'||q.level===learn.level)&&(learn.topic==='Все'||q.category===learn.topic)&&(learn.list==='Все'||learn.list==='Мой список'&&state.mine[l.id]||learn.list==='Ошибки'&&errors(q)||learn.list==='Знаю'&&isKnown(l))}
 function pool(){return all.filter(q=>focusList(q,lessons[q.lesson-1]))}
 function learnUI(){const p=pool(),due=p.filter(isDue),newQ=due.filter(q=>!rev(q).attempts).length,ready=due.length-newQ;
-app.innerHTML='<section class="hero"><div><div class="eyebrow">Английский · A1–B2</div><h1>Грамматика каждый день</h1><p>34 урока, 102 задания. Учись через карточки, тесты и письменные ответы.</p></div><div class="progress"><div class="countgrid"><div><strong>'+ready+'</strong><span>К повторению</span></div><div><strong>'+newQ+'</strong><span>Новые задания</span></div></div><div class="bar"><span style="width:'+100*lessons.filter(isKnown).length/lessons.length+'%"></span></div><span class="small">'+lessons.filter(isKnown).length+' из '+lessons.length+' тем освоено</span></div></section><section class="panel"><h2>Что учим сегодня?</h2><div class="label">Список</div>'+chips('list',['Все','Мой список','Ошибки','Знаю'],learn.list)+'<div class="label">Уровень</div>'+chips('levels',['Все','A1','A2','B1','B2'],learn.level)+'<div class="label">Темы</div>'+chips('topics',categories,learn.topic)+'<div class="label">Режим</div><div class="modegrid"><button class="mode '+(learn.mode==='card'?'active':'')+'" data-mode="card">Карточки<span>Вспомни ответ и оцени себя</span></button><button class="mode '+(learn.mode==='test'?'active':'')+'" data-mode="test">Тест<span>Выбери правильный вариант</span></button><button class="mode '+(learn.mode==='write'?'active':'')+'" data-mode="write">Написание<span>Впиши ответ самостоятельно</span></button></div><div class="row" style="margin-top:18px"><button id="daily" class="btn">Начать тренировку ('+Math.min(10,due.length)+')</button><button id="allPractice" class="btn secondary">Тренировать все по фильтру ('+p.length+')</button></div><p class="small">Интервалы повторений: 1, 3, 7 дней. Четыре правильных ответа в разные дни — задание освоено. Ошибка сбрасывает серию.</p></section><section id="practice"></section><footer>Прогресс хранится в браузере; резервная копия доступна в статистике.</footer>';
+app.innerHTML='<section class="hero"><div><div class="eyebrow">Английский · A1–B2</div><h1>Грамматика каждый день</h1><p>34 урока, 102 задания. Учись через карточки, тесты и письменные ответы.</p></div><div class="progress"><div class="countgrid"><div><strong>'+ready+'</strong><span>К повторению</span></div><div><strong>'+newQ+'</strong><span>Новые задания</span></div></div><div class="bar"><span style="width:'+100*lessons.filter(isKnown).length/lessons.length+'%"></span></div><span class="small">'+lessons.filter(isKnown).length+' из '+lessons.length+' тем освоено</span></div></section><section class="panel"><h2>Что учим сегодня?</h2><div class="label">Список</div>'+chips('list',['Все','Мой список','Ошибки','Знаю'],learn.list)+'<div class="label">Уровень</div>'+chips('levels',['Все','A1','A2','B1','B2'],learn.level)+'<div class="label">Темы</div>'+chips('topics',categories,learn.topic)+'<div class="label">Режим</div><div class="modegrid"><button class="mode '+(learn.mode==='card'?'active':'')+'" data-mode="card">Карточки<span>Вспомни ответ и оцени себя</span></button><button class="mode '+(learn.mode==='test'?'active':'')+'" data-mode="test">Тест<span>Выбери правильный вариант</span></button><button class="mode '+(learn.mode==='write'?'active':'')+'" data-mode="write">Написание<span>Впиши ответ самостоятельно</span></button></div><div class="row" style="margin-top:18px"><button id="daily" class="btn">Начать тренировку ('+Math.min(10,due.length)+')</button><button id="allPractice" class="btn secondary">Тренировать все по фильтру ('+p.length+')</button></div><p class="small">Интервалы повторений: 1, 3, 7 дней. Четыре правильных ответа в разные дни — задание освоено. Ошибка сбрасывает серию.</p></section><section id="practice"></section><footer>Прогресс хранится в браузере, а после входа через Google синхронизируется с аккаунтом. Резервная копия — в статистике.</footer>';
 bindChips('list',v=>{learn.list=v;learnUI()});bindChips('levels',v=>{learn.level=v;learnUI()});bindChips('topics',v=>{learn.topic=v;learnUI()});document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{learn.mode=b.dataset.mode;learnUI()});document.getElementById('daily').onclick=()=>start(shuffle(due.filter(q=>rev(q).attempts>0)).concat(shuffle(due.filter(q=>!rev(q).attempts))).slice(0,10),learn.mode);document.getElementById('allPractice').onclick=()=>start(shuffle(p).slice(0,10),learn.mode)}
 function start(items,mode){session={items,index:0,score:0,mode,answered:false};drawQuiz();document.getElementById('practice').scrollIntoView({behavior:'smooth',block:'start'})}
 function drawQuiz(){const s=session,area=document.getElementById('practice');area.className='panel';if(!s.items.length){area.innerHTML='<div class="empty">Нет заданий. Выбери другой фильтр или режим «Тренировать все».</div>';return}if(s.index>=s.items.length){area.innerHTML='<h2>Результат</h2><p class="big">'+s.score+' / '+s.items.length+'</p><p>'+(s.score===s.items.length?'Отлично, все верно!':'Ошибки доступны через фильтр «Ошибки».')+'</p><button class="btn" id="finish">Готово</button>';document.getElementById('finish').onclick=()=>{session=null;render();scrollTo(0,0)};return}
@@ -41,11 +43,868 @@ function norm(x){return x.toLowerCase().trim().replace(/[’‘]/g,"'").replace(
 function answer(ok,q){if(session.answered)return;session.answered=true;if(ok)session.score++;record(q,ok);document.getElementById('feedback').innerHTML='<div class="feedback"><strong>'+(ok?'✓ Верно!':'Ответ: '+esc(q.a))+'</strong><br>'+esc(q.why)+'<p class="small">Серия: '+rev(q).streak+' из 4</p></div><button id="nextQ" class="btn">'+(session.index===session.items.length-1?'Результат':'Дальше')+'</button>';document.getElementById('nextQ').onclick=()=>{session.index++;drawQuiz()}}
 function catalog(){app.innerHTML='<div class="title-row"><h1>Все темы</h1><span class="meta" id="total"></span></div><section class="panel" style="margin-top:0"><input type="search" id="search" placeholder="Найти тему: Present Perfect…" aria-label="Поиск тем" style="width:100%"><div class="label">Статус</div>'+chips('cstatus',['Все','Мой список','Знаю','Не освоено'],cat.status)+'<div class="label">Уровень</div>'+chips('clevel',['Все','A1','A2','B1','B2'],cat.level)+'<div class="label">Раздел</div>'+chips('ctopic',categories,cat.topic)+'</section><div id="entries" class="catalog"></div>';
 let s=document.getElementById('search');s.value=cat.query;s.oninput=()=>{cat.query=s.value;entries()};bindChips('cstatus',v=>{cat.status=v;catalog()});bindChips('clevel',v=>{cat.level=v;catalog()});bindChips('ctopic',v=>{cat.topic=v;catalog()});entries()}
-function entries(){let a=lessons.filter(l=>(cat.level==='Все'||l.level===cat.level)&&(cat.topic==='Все'||l.category===cat.topic)&&(cat.status==='Все'||cat.status==='Мой список'&&state.mine[l.id]||cat.status==='Знаю'&&isKnown(l)||cat.status==='Не освоено'&&!isKnown(l))&&[l.title,l.rule,l.examples.join(' ')].join(' ').toLowerCase().includes(cat.query.toLowerCase().trim()));document.getElementById('total').textContent=a.length+' тем';document.getElementById('entries').innerHTML=a.map(l=>'<div class="entry"><div class="row"><div>'+badge(l.level)+' <span class="small">'+esc(l.category)+'</span></div><span class="small">'+(isKnown(l)?'✓ Знаю':l.qs.filter(q=>rev(q).streak>=4).length+'/3 освоено')+'</span></div><h3>'+esc(l.title)+'</h3><div class="row"><button class="btn" data-open="'+l.id+'">Открыть урок</button><div class="actions"><button class="tinybtn '+(state.mine[l.id]?'on':'')+'" data-mine="'+l.id+'">'+(state.mine[l.id]?'★ В моём списке':'☆ Мой список')+'</button><button class="tinybtn '+(state.known[l.id]?'on':'')+'" data-known="'+l.id+'">'+(state.known[l.id]?'✓ Отменить отметку':'Уже знаю')+'</button></div></div></div>').join('')||'<div class="empty">Нет совпадений</div>';document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openLesson(+b.dataset.open));document.querySelectorAll('[data-mine]').forEach(b=>b.onclick=()=>{let id=b.dataset.mine;if(state.mine[id])delete state.mine[id];else state.mine[id]=true;save();entries()});document.querySelectorAll('[data-known]').forEach(b=>b.onclick=()=>{let id=b.dataset.known;if(state.known[id])delete state.known[id];else state.known[id]=true;save();entries()})}
+function entries(){let a=lessons.filter(l=>(cat.level==='Все'||l.level===cat.level)&&(cat.topic==='Все'||l.category===cat.topic)&&(cat.status==='Все'||cat.status==='Мой список'&&state.mine[l.id]||cat.status==='Знаю'&&isKnown(l)||cat.status==='Не освоено'&&!isKnown(l))&&[l.title,l.rule,l.examples.join(' ')].join(' ').toLowerCase().includes(cat.query.toLowerCase().trim()));document.getElementById('total').textContent=a.length+' тем';document.getElementById('entries').innerHTML=a.map(l=>'<div class="entry"><div class="row"><div>'+badge(l.level)+' <span class="small">'+esc(l.category)+'</span></div><span class="small">'+(isKnown(l)?'✓ Знаю':l.qs.filter(q=>rev(q).streak>=4).length+'/3 освоено')+'</span></div><h3>'+esc(l.title)+'</h3><div class="row"><button class="btn" data-open="'+l.id+'">Открыть урок</button><div class="actions"><button class="tinybtn '+(state.mine[l.id]?'on':'')+'" data-mine="'+l.id+'">'+(state.mine[l.id]?'★ В моём списке':'☆ Мой список')+'</button><button class="tinybtn '+(state.known[l.id]?'on':'')+'" data-known="'+l.id+'">'+(state.known[l.id]?'✓ Отменить отметку':'Уже знаю')+'</button></div></div></div>').join('')||'<div class="empty">Нет совпадений</div>';document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openLesson(+b.dataset.open));document.querySelectorAll('[data-mine]').forEach(b=>b.onclick=()=>{let id=b.dataset.mine;if(state.mine[id])delete state.mine[id];else state.mine[id]=true;state.mineAt[id]=Date.now();save();entries()});document.querySelectorAll('[data-known]').forEach(b=>b.onclick=()=>{let id=b.dataset.known;if(state.known[id])delete state.known[id];else state.known[id]=true;state.knownAt[id]=Date.now();save();entries()})}
 function openLesson(id){view='lesson';lessonId=id;session=null;render();scrollTo(0,0)}
-function lessonUI(){const l=lessons[lessonId-1],q=all.filter(q=>q.lesson===l.id);app.innerHTML='<div class="lesson"><button class="btn secondary" id="back">Все темы</button><section class="panel">'+badge(l.level)+'<h1>'+esc(l.title)+'</h1><h2>Правило</h2><p>'+esc(l.rule)+'</p><h2>Примеры</h2><ul class="examples">'+l.examples.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><div class="row"><button class="btn secondary" id="mine">'+(state.mine[l.id]?'★ Убрать из списка':'☆ Мой список')+'</button><button class="btn secondary" id="known">'+(state.known[l.id]?'✓ Отменить отметку':'Уже знаю')+'</button></div></section><div class="modegrid"><button class="mode" data-lmode="card">Карточки<span>3 задания</span></button><button class="mode" data-lmode="test">Тест<span>3 задания</span></button><button class="mode" data-lmode="write">Написание<span>3 задания</span></button></div><section id="practice"></section><div class="lesson-nav">'+(l.id>1?'<button class="btn secondary" id="prev">Предыдущая тема</button>':'<span></span>')+(l.id<lessons.length?'<button class="btn secondary" id="next">Следующая тема</button>':'')+'</div></div>';document.getElementById('back').onclick=()=>go('catalog');document.getElementById('mine').onclick=()=>{if(state.mine[l.id])delete state.mine[l.id];else state.mine[l.id]=true;save();lessonUI()};document.getElementById('known').onclick=()=>{if(state.known[l.id])delete state.known[l.id];else state.known[l.id]=true;save();lessonUI()};document.getElementById('prev')?.addEventListener('click',()=>openLesson(l.id-1));document.getElementById('next')?.addEventListener('click',()=>openLesson(l.id+1));document.querySelectorAll('[data-lmode]').forEach(b=>b.onclick=()=>start(q,b.dataset.lmode))}
-function stats(){const hard=all.filter(q=>rev(q).errors).sort((a,b)=>rev(b).errors-rev(a).errors).slice(0,6);app.innerHTML='<h1>Статистика</h1><div class="stat-grid"><div class="stat"><strong>'+lessons.filter(isKnown).length+' / 34</strong><span class="meta">Тем освоено</span></div><div class="stat"><strong>'+all.filter(q=>rev(q).streak>=4).length+' / 102</strong><span class="meta">Заданий освоено</span></div><div class="stat"><strong>'+(state.attempted?Math.round(100*state.correct/state.attempted)+'%':'—')+'</strong><span class="meta">Точность</span></div></div><section class="panel"><h2>По уровням</h2>'+['A1','A2','B1','B2'].map(f=>{let l=lessons.filter(x=>x.level===f),n=l.filter(isKnown).length;return '<div class="row" style="margin-top:16px">'+badge(f)+'<strong>'+n+' / '+l.length+'</strong></div><div class="qbar"><span style="width:'+100*n/l.length+'%"></span></div>'}).join('')+'</section><section class="panel"><h2>Сложные вопросы</h2>'+(hard.length?hard.map(q=>'<div class="entry" style="margin-top:8px"><div class="row"><strong>'+esc(q.q)+'</strong><span class="small">Ошибок: '+rev(q).errors+'</span></div><div class="meta">'+esc(q.title)+'</div><button class="tinybtn" data-hard="'+q.lesson+'">Повторить правило</button></div>').join(''):'<p class="muted">Пока нет ошибок.</p>')+'</section><section class="panel"><h2>Резервная копия</h2><p>Данные остаются в этом браузере. Чтобы перенести прогресс на другое устройство, сохрани JSON и загрузи его там.</p><div class="actions"><button class="btn secondary" id="export">Скачать прогресс</button><button class="btn secondary" id="import">Импортировать</button><input type="file" accept="application/json,.json" id="file" hidden></div><p id="notice" class="small" role="status"></p></section>';document.querySelectorAll('[data-hard]').forEach(b=>b.onclick=()=>openLesson(+b.dataset.hard));document.getElementById('export').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({schema:'grammar-studio-v2',...state},null,2)],{type:'application/json'}));a.href=u;a.download='grammar-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};document.getElementById('import').onclick=()=>document.getElementById('file').click();document.getElementById('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>1e6)throw Error();let p=JSON.parse(await f.text());if(p.schema!=='grammar-studio-v2')throw Error();let checked=clean(p);if(!confirm('Заменить текущий прогресс данными из файла?'))return;state=checked;save();stats();document.getElementById('notice').textContent='Прогресс восстановлен.'}catch{document.getElementById('notice').textContent='Файл не распознан. Выбери резервную копию Grammar Studio.'}}}
+function lessonUI(){const l=lessons[lessonId-1],q=all.filter(q=>q.lesson===l.id);app.innerHTML='<div class="lesson"><button class="btn secondary" id="back">Все темы</button><section class="panel">'+badge(l.level)+'<h1>'+esc(l.title)+'</h1><h2>Правило</h2><p>'+esc(l.rule)+'</p><h2>Примеры</h2><ul class="examples">'+l.examples.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><div class="row"><button class="btn secondary" id="mine">'+(state.mine[l.id]?'★ Убрать из списка':'☆ Мой список')+'</button><button class="btn secondary" id="known">'+(state.known[l.id]?'✓ Отменить отметку':'Уже знаю')+'</button></div></section><div class="modegrid"><button class="mode" data-lmode="card">Карточки<span>3 задания</span></button><button class="mode" data-lmode="test">Тест<span>3 задания</span></button><button class="mode" data-lmode="write">Написание<span>3 задания</span></button></div><section id="practice"></section><div class="lesson-nav">'+(l.id>1?'<button class="btn secondary" id="prev">Предыдущая тема</button>':'<span></span>')+(l.id<lessons.length?'<button class="btn secondary" id="next">Следующая тема</button>':'')+'</div></div>';document.getElementById('back').onclick=()=>go('catalog');document.getElementById('mine').onclick=()=>{if(state.mine[l.id])delete state.mine[l.id];else state.mine[l.id]=true;state.mineAt[l.id]=Date.now();save();lessonUI()};document.getElementById('known').onclick=()=>{if(state.known[l.id])delete state.known[l.id];else state.known[l.id]=true;state.knownAt[l.id]=Date.now();save();lessonUI()};document.getElementById('prev')?.addEventListener('click',()=>openLesson(l.id-1));document.getElementById('next')?.addEventListener('click',()=>openLesson(l.id+1));document.querySelectorAll('[data-lmode]').forEach(b=>b.onclick=()=>start(q,b.dataset.lmode))}
+function stats(){const hard=all.filter(q=>rev(q).errors).sort((a,b)=>rev(b).errors-rev(a).errors).slice(0,6);app.innerHTML='<h1>Статистика</h1><div class="stat-grid"><div class="stat"><strong>'+lessons.filter(isKnown).length+' / 34</strong><span class="meta">Тем освоено</span></div><div class="stat"><strong>'+all.filter(q=>rev(q).streak>=4).length+' / 102</strong><span class="meta">Заданий освоено</span></div><div class="stat"><strong>'+(state.attempted?Math.round(100*state.correct/state.attempted)+'%':'—')+'</strong><span class="meta">Точность</span></div></div><section class="panel"><h2>По уровням</h2>'+['A1','A2','B1','B2'].map(f=>{let l=lessons.filter(x=>x.level===f),n=l.filter(isKnown).length;return '<div class="row" style="margin-top:16px">'+badge(f)+'<strong>'+n+' / '+l.length+'</strong></div><div class="qbar"><span style="width:'+100*n/l.length+'%"></span></div>'}).join('')+'</section><section class="panel"><h2>Сложные вопросы</h2>'+(hard.length?hard.map(q=>'<div class="entry" style="margin-top:8px"><div class="row"><strong>'+esc(q.q)+'</strong><span class="small">Ошибок: '+rev(q).errors+'</span></div><div class="meta">'+esc(q.title)+'</div><button class="tinybtn" data-hard="'+q.lesson+'">Повторить правило</button></div>').join(''):'<p class="muted">Пока нет ошибок.</p>')+'</section><section class="panel"><h2>Резервная копия</h2><p>Данные хранятся в этом браузере, а при входе через Google — ещё и в вашем аккаунте. Резервную копию в JSON можно сохранить и загрузить на другом устройстве.</p><div class="actions"><button class="btn secondary" id="export">Скачать прогресс</button><button class="btn secondary" id="import">Импортировать</button><input type="file" accept="application/json,.json" id="file" hidden></div><p id="notice" class="small" role="status"></p></section>';document.querySelectorAll('[data-hard]').forEach(b=>b.onclick=()=>openLesson(+b.dataset.hard));document.getElementById('export').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({schema:'grammar-studio-v2',...state},null,2)],{type:'application/json'}));a.href=u;a.download='grammar-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};document.getElementById('import').onclick=()=>document.getElementById('file').click();document.getElementById('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>1e6)throw Error();let p=JSON.parse(await f.text());if(p.schema!=='grammar-studio-v2')throw Error();let checked=clean(p);if(!confirm('Заменить текущий прогресс данными из файла?'))return;state=checked;save();stats();document.getElementById('notice').textContent='Прогресс восстановлен.'}catch{document.getElementById('notice').textContent='Файл не распознан. Выбери резервную копию Grammar Studio.'}}}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>go(b.dataset.view));render()
+</script>
+<script>
+/* ===== Аккаунт Google и синхронизация прогресса ===== */
+(function(){
+'use strict';
+
+// Публичный OAuth Client ID типа «Веб-приложение» (не секрет).
+// Вставьте сюда строку вида 1234567890-xxxx.apps.googleusercontent.com.
+var GOOGLE_CLIENT_ID = '';
+
+var CLIENT_ID_KEY = 'grammarStudioGoogleClientId';
+var ACCOUNT_KEY = 'grammarStudioV2:account';
+var CLAIM_KEY = KEY + ':owner';
+var LAST_SYNC_PREFIX = 'grammarStudioV2:syncedAt:';
+var DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
+var SCOPES = 'openid email profile ' + DRIVE_SCOPE;
+var FILE_NAME = 'grammar-studio-progress.json';
+var GIS_SRC = 'https://accounts.google.com/gsi/client';
+var API = 'https://www.googleapis.com';
+
+var G_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
+
+/* ---------- Настройки и хранилище ---------- */
+
+function isValidClientId(id){ return typeof id === 'string' && /^[A-Za-z0-9_-]+\.apps\.googleusercontent\.com$/.test(id); }
+
+function currentClientId(){
+  var baked = String(GOOGLE_CLIENT_ID || '').trim();
+  if (baked) return isValidClientId(baked) ? baked : '';
+  var saved = '';
+  try { saved = String(localStorage.getItem(CLIENT_ID_KEY) || '').trim(); } catch (e) {}
+  return isValidClientId(saved) ? saved : '';
+}
+
+function safeGet(key){ try { return localStorage.getItem(key); } catch (e) { return null; } }
+function safeSet(key, value){ try { localStorage.setItem(key, value); } catch (e) {} }
+function safeRemove(key){ try { localStorage.removeItem(key); } catch (e) {} }
+
+function accountKey(sub){ return KEY + ':u:' + sub; }
+
+function loadRawState(key){
+  try {
+    var raw = localStorage.getItem(key);
+    if (!raw) return null;
+    return clean(JSON.parse(raw));
+  } catch (e) { return null; }
+}
+
+function cleanProfile(p){
+  if (!p || typeof p !== 'object') return null;
+  var sub = String(p.sub || '');
+  if (!/^[A-Za-z0-9_-]{1,128}$/.test(sub)) return null;
+  var email = typeof p.email === 'string' ? p.email.slice(0, 200) : '';
+  var name = '';
+  if (typeof p.name === 'string' && p.name.trim()) name = p.name.trim().slice(0, 100);
+  else if (typeof p.given_name === 'string' && p.given_name.trim()) name = p.given_name.trim().slice(0, 100);
+  else name = email.split('@')[0] || 'Аккаунт Google';
+  var picture = typeof p.picture === 'string' && /^https:\/\//.test(p.picture) ? p.picture.slice(0, 500) : '';
+  return { sub: sub, email: email, name: name, picture: picture };
+}
+
+function loadSavedProfile(){
+  try { return cleanProfile(JSON.parse(safeGet(ACCOUNT_KEY) || 'null')); } catch (e) { return null; }
+}
+
+/* ---------- Состояние облака ---------- */
+
+var profile = null;          // {sub, email, name, picture}
+var token = '';
+var tokenExpiresAt = 0;
+var gisReady = false;
+var gisPromise = null;
+var gisError = false;
+var uiState = 'idle';        // idle | loading | authorizing | syncing | synced | offline | auth | error
+var uiMessage = '';
+var needsReauth = false;
+var authorizing = false;
+var syncing = false;
+var queued = false;
+var dirty = false;
+var syncGen = 0;
+var syncTimer = 0;
+var lastSyncedAt = 0;
+
+function persistLocal(){
+  try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (e) {}
+}
+
+/* ---------- Объединение прогресса ---------- */
+
+function reviewRank(r){
+  return [r.updatedAt || 0, r.attempts || 0, r.streak || 0, r.errors || 0, r.due || 0, (r.last === undefined || r.last === null) ? -1 : r.last];
+}
+
+function betterReview(a, b){
+  if (!a) return b || null;
+  if (!b) return a;
+  var ka = reviewRank(a), kb = reviewRank(b);
+  for (var i = 0; i < ka.length; i++) {
+    if (ka[i] !== kb[i]) return ka[i] > kb[i] ? a : b;
+  }
+  return a;
+}
+
+function mergeFlag(av, at, bv, bt){
+  if (av === bv) return { v: av, t: Math.max(at, bt) };
+  if (at !== bt) return at > bt ? { v: av, t: at } : { v: bv, t: bt };
+  return { v: true, t: Math.max(at, bt) };
+}
+
+function mergeStates(a, b){
+  a = a || fresh();
+  b = b || fresh();
+  var out = fresh();
+  for (var i = 0; i < all.length; i++) {
+    var q = all[i];
+    var r = betterReview(a.reviews[q.id], b.reviews[q.id]);
+    if (r) {
+      out.reviews[q.id] = {
+        streak: Math.min(4, validCount(r.streak)),
+        due: validCount(r.due),
+        last: Number.isFinite(r.last) ? Math.floor(r.last) : -1,
+        attempts: validCount(r.attempts),
+        errors: validCount(r.errors),
+        updatedAt: validTime(r.updatedAt)
+      };
+    }
+  }
+  var att = 0, ok = 0;
+  for (var qid in out.reviews) {
+    if (!Object.prototype.hasOwnProperty.call(out.reviews, qid)) continue;
+    att += out.reviews[qid].attempts;
+    ok += Math.max(0, out.reviews[qid].attempts - out.reviews[qid].errors);
+  }
+  for (var j = 0; j < lessons.length; j++) {
+    var l = lessons[j];
+    var k = mergeFlag(a.known[l.id] === true, validTime(a.knownAt && a.knownAt[l.id]), b.known[l.id] === true, validTime(b.knownAt && b.knownAt[l.id]));
+    if (k.v) out.known[l.id] = true;
+    if (k.t) out.knownAt[l.id] = k.t;
+    var m = mergeFlag(a.mine[l.id] === true, validTime(a.mineAt && a.mineAt[l.id]), b.mine[l.id] === true, validTime(b.mineAt && b.mineAt[l.id]));
+    if (m.v) out.mine[l.id] = true;
+    if (m.t) out.mineAt[l.id] = m.t;
+  }
+  out.attempted = validCount(att);
+  out.correct = Math.min(out.attempted, validCount(ok));
+  return out;
+}
+
+function statesEqual(a, b){
+  try { return JSON.stringify(a) === JSON.stringify(b); } catch (e) { return false; }
+}
+
+/* ---------- Ошибки ---------- */
+
+function errorCode(err){
+  if (!err) return '';
+  if (err.code === 'drive') return 'drive_' + (err.status || 0);
+  return String(err.code || err.error || '');
+}
+
+function isInteractionError(code){
+  return code === 'interaction_required' || code === 'login_required' || code === 'consent_required' ||
+    code === 'account_selection_required' || code === 'invalid_grant' || code === 'timeout';
+}
+
+function describeError(err){
+  var code = errorCode(err);
+  switch (code) {
+    case 'popup_failed_to_open': return 'Браузер заблокировал окно входа. Разрешите всплывающие окна для этого сайта и попробуйте снова.';
+    case 'popup_closed': case 'popup_closed_by_user': return 'Вход отменён.';
+    case 'timeout': return 'Google не ответил вовремя. Попробуйте войти ещё раз.';
+    case 'access_denied': return 'Доступ не предоставлен. Без доступа к Google Диску прогресс нельзя сохранить в аккаунте.';
+    case 'scope_denied': return 'Нужно разрешить доступ к служебной папке приложения на Google Диске.';
+    case 'interaction_required': case 'login_required': case 'consent_required': case 'account_selection_required':
+      return 'Нужно снова войти в Google.';
+    case 'invalid_client': return 'Google не принял Client ID. Проверьте настройки OAuth-клиента.';
+    case 'origin_mismatch': return 'Адрес сайта не указан в Authorized JavaScript origins OAuth-клиента.';
+    case 'redirect_uri_mismatch': return 'Адрес сайта не разрешён в настройках OAuth-клиента.';
+    case 'gis_unavailable': return 'Не удалось загрузить Google Sign-In. Проверьте интернет или отключите блокировщик.';
+    case 'unauthorized': return 'Сессия Google истекла.';
+    case 'no_token': return 'Google не вернул токен доступа.';
+    case 'network': return 'Не удалось связаться с Google. Проверьте подключение к интернету.';
+    case 'profile': return 'Не удалось получить данные аккаунта Google.';
+    case 'drive_403': return 'Google Диск отклонил запрос (403). Проверьте, что Google Drive API включён в проекте и доступ к нему разрешён.';
+    case 'drive_404': return 'Файл прогресса не найден на Google Диске.';
+    default:
+      if (code.indexOf('drive_') === 0) return 'Google Диск вернул ошибку' + (err && err.status ? ' (' + err.status + ')' : '') + '. Попробуйте позже.';
+      return 'Не удалось войти через Google' + (code ? ' (' + code + ')' : '') + '. Попробуйте ещё раз.';
+  }
+}
+
+/* ---------- Google Identity Services ---------- */
+
+function loadGis(){
+  if (gisReady && window.google && window.google.accounts && window.google.accounts.oauth2) return Promise.resolve();
+  if (gisPromise) return gisPromise;
+  gisError = false;
+  gisPromise = new Promise(function(resolve, reject){
+    if (window.google && window.google.accounts && window.google.accounts.oauth2) {
+      gisReady = true; gisPromise = null; resolve(); return;
+    }
+    var s = document.createElement('script');
+    s.src = GIS_SRC;
+    s.async = true;
+    s.defer = true;
+    s.onload = function(){
+      if (window.google && window.google.accounts && window.google.accounts.oauth2) {
+        gisReady = true; gisPromise = null; gisError = false; resolve();
+      } else {
+        gisReady = false; gisPromise = null; gisError = true;
+        if (s.parentNode) s.parentNode.removeChild(s);
+        reject({ code: 'gis_unavailable' });
+      }
+    };
+    s.onerror = function(){
+      gisReady = false; gisPromise = null; gisError = true;
+      if (s.parentNode) s.parentNode.removeChild(s);
+      reject({ code: 'gis_unavailable' });
+    };
+    document.head.appendChild(s);
+  });
+  return gisPromise;
+}
+
+function preloadGis(){
+  if (gisReady || gisPromise || !currentClientId() || !navigator.onLine) return;
+  loadGis().then(function(){
+    if (view === 'account') refreshAccountView();
+  }).catch(function(){
+    if (view === 'account') refreshAccountView();
+  });
+}
+
+function requestToken(opts, timeoutMs){
+  opts = opts || {};
+  return new Promise(function(resolve, reject){
+    if (!(window.google && window.google.accounts && window.google.accounts.oauth2)) {
+      reject({ code: 'gis_unavailable' });
+      return;
+    }
+    var settled = false, timer = 0;
+    function finish(fn, value){
+      if (settled) return;
+      settled = true;
+      if (timer) clearTimeout(timer);
+      fn(value);
+    }
+    if (timeoutMs > 0) {
+      timer = setTimeout(function(){ finish(reject, { code: 'timeout' }); }, timeoutMs);
+    }
+    var client;
+    try {
+      client = window.google.accounts.oauth2.initTokenClient({
+        client_id: currentClientId(),
+        scope: SCOPES,
+        callback: function(resp){
+          if (!resp || resp.error) { finish(reject, resp || { code: 'no_token' }); return; }
+          finish(resolve, resp);
+        },
+        error_callback: function(err){ finish(reject, err || { code: 'auth_error' }); }
+      });
+    } catch (e) {
+      finish(reject, { code: 'auth_error', message: String(e && e.message || e) });
+      return;
+    }
+    var cfg = {};
+    if (opts.prompt !== undefined) cfg.prompt = opts.prompt;
+    if (opts.login_hint) cfg.login_hint = opts.login_hint;
+    try {
+      client.requestAccessToken(cfg);
+    } catch (e) {
+      finish(reject, { code: 'auth_error', message: String(e && e.message || e) });
+    }
+  });
+}
+
+function hasDriveScope(resp){
+  if (resp && typeof resp.scope === 'string') return resp.scope.split(/\s+/).indexOf(DRIVE_SCOPE) !== -1;
+  try {
+    return !!(window.google && window.google.accounts && window.google.accounts.oauth2 &&
+      window.google.accounts.oauth2.hasGrantedAllScopes(resp, DRIVE_SCOPE));
+  } catch (e) { return false; }
+}
+
+function acceptToken(resp){
+  if (!resp) throw { code: 'no_token' };
+  if (resp.error) throw resp;
+  if (!resp.access_token) throw { code: 'no_token' };
+  if (!hasDriveScope(resp)) {
+    try {
+      if (window.google && window.google.accounts && window.google.accounts.oauth2 && window.google.accounts.oauth2.revoke) {
+        window.google.accounts.oauth2.revoke(resp.access_token, function(){});
+      }
+    } catch (e) {}
+    throw { code: 'scope_denied' };
+  }
+  token = resp.access_token;
+  var ttl = Number(resp.expires_in) > 0 ? Number(resp.expires_in) : 3600;
+  tokenExpiresAt = Date.now() + ttl * 1000;
+  needsReauth = false;
+}
+
+function startSignIn(){
+  if (!currentClientId()) { setUi('error', 'Вход через Google ещё не настроен: не указан Client ID.'); return; }
+  if (!navigator.onLine) { setUi('offline', 'Для входа через Google нужен интернет. Без входа прогресс сохраняется на этом устройстве.'); return; }
+  if (authorizing) return;
+  if (!gisReady) {
+    setUi('loading');
+    loadGis().then(function(){
+      if (view === 'account') refreshAccountView();
+    }).catch(function(err){
+      setUi('error', describeError(err));
+    });
+    return;
+  }
+  authorizing = true;
+  var started = Date.now();
+  var focusHandler = function(){
+    setTimeout(function(){
+      if (authorizing && Date.now() - started > 700) {
+        authorizing = false;
+        if (profile) { needsReauth = true; setUi('auth', 'Вход не завершён. Нажмите «Войти снова».'); }
+        else setUi('idle', 'Вход не завершён. Попробуйте ещё раз.');
+      }
+    }, 900);
+  };
+  window.addEventListener('focus', focusHandler, { once: true });
+  setUi('authorizing');
+  var hint = profile && profile.email ? profile.email : undefined;
+  requestToken({ prompt: 'select_account', login_hint: hint }, 600000).then(function(resp){
+    window.removeEventListener('focus', focusHandler);
+    authorizing = false;
+    acceptToken(resp);
+    return fetchProfile(resp.access_token).then(function(prof){
+      activateAccount(prof);
+    });
+  }).catch(function(err){
+    window.removeEventListener('focus', focusHandler);
+    authorizing = false;
+    handleSignInError(err);
+  });
+}
+
+function handleSignInError(err){
+  var code = errorCode(err);
+  if (code === 'offline') {
+    setUi('offline', 'Для входа через Google нужен интернет. Без входа прогресс сохраняется на этом устройстве.');
+    return;
+  }
+  if (profile) {
+    needsReauth = true;
+    if (code === 'profile' || code === 'network' || code.indexOf('drive_') === 0) setUi('error', describeError(err));
+    else setUi('auth', describeError(err));
+    return;
+  }
+  setUi('error', describeError(err));
+}
+
+async function fetchProfile(accessToken){
+  var res;
+  try {
+    res = await fetch(API + '/oauth2/v3/userinfo', {
+      headers: { Authorization: 'Bearer ' + accessToken },
+      cache: 'no-store'
+    });
+  } catch (e) { throw { code: 'network' }; }
+  if (res.status === 401) throw { code: 'unauthorized' };
+  if (!res.ok) throw { code: 'profile' };
+  var data;
+  try { data = await res.json(); } catch (e) { throw { code: 'profile' }; }
+  var prof = cleanProfile(data);
+  if (!prof) throw { code: 'profile' };
+  return prof;
+}
+
+/* ---------- Google Drive: appDataFolder ---------- */
+
+async function driveRequest(url, opts, accessToken){
+  var headers = { Authorization: 'Bearer ' + accessToken };
+  if (opts && opts.headers) {
+    for (var k in opts.headers) if (Object.prototype.hasOwnProperty.call(opts.headers, k)) headers[k] = opts.headers[k];
+  }
+  var init = {};
+  if (opts) for (var p in opts) if (Object.prototype.hasOwnProperty.call(opts, p) && p !== 'headers') init[p] = opts[p];
+  init.headers = headers;
+  var res;
+  try { res = await fetch(url, init); } catch (e) { throw { code: 'network' }; }
+  if (res.status === 401) throw { code: 'unauthorized' };
+  if (!res.ok) throw { code: 'drive', status: res.status };
+  return res;
+}
+
+async function findRemoteFile(accessToken){
+  var q = "name='" + FILE_NAME + "' and trashed=false";
+  var url = API + '/drive/v3/files?spaces=appDataFolder&q=' + encodeURIComponent(q) +
+    '&fields=' + encodeURIComponent('files(id,name,modifiedTime)') + '&pageSize=10';
+  var res = await driveRequest(url, { method: 'GET', cache: 'no-store' }, accessToken);
+  var data;
+  try { data = await res.json(); } catch (e) { throw { code: 'drive', status: 0 }; }
+  var files = (data && Array.isArray(data.files) ? data.files : []).filter(function(f){
+    return f && typeof f.id === 'string' && f.id;
+  });
+  if (!files.length) return null;
+  files.sort(function(a, b){ return String(b.modifiedTime || '').localeCompare(String(a.modifiedTime || '')); });
+  for (var i = 1; i < files.length; i++) {
+    driveRequest(API + '/drive/v3/files/' + encodeURIComponent(files[i].id), { method: 'DELETE' }, accessToken).catch(function(){});
+  }
+  return { id: files[0].id };
+}
+
+async function downloadRemote(fileId, accessToken){
+  var res = await driveRequest(API + '/drive/v3/files/' + encodeURIComponent(fileId) + '?alt=media', { method: 'GET', cache: 'no-store' }, accessToken);
+  var data;
+  try { data = await res.json(); } catch (e) { return { state: fresh(), valid: false }; }
+  try {
+    var src = data && typeof data === 'object' && data.state !== undefined ? data.state : data;
+    return { state: clean(src), valid: true };
+  } catch (e) { return { state: fresh(), valid: false }; }
+}
+
+async function uploadRemote(fileId, stateObj, accessToken){
+  var body = JSON.stringify({ schema: 'grammar-studio-progress', version: 1, updatedAt: Date.now(), state: stateObj });
+  var id = fileId;
+  if (!id) {
+    var res = await driveRequest(API + '/drive/v3/files?fields=id', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=UTF-8' },
+      body: JSON.stringify({ name: FILE_NAME, parents: ['appDataFolder'], mimeType: 'application/json' })
+    }, accessToken);
+    var meta;
+    try { meta = await res.json(); } catch (e) { throw { code: 'drive', status: 0 }; }
+    if (!meta || typeof meta.id !== 'string' || !meta.id) throw { code: 'drive', status: 0 };
+    id = meta.id;
+  }
+  try {
+    await driveRequest(API + '/upload/drive/v3/files/' + encodeURIComponent(id) + '?uploadType=media&fields=id', {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json; charset=UTF-8' },
+      body: body
+    }, accessToken);
+  } catch (e) {
+    if (fileId && e && e.code === 'drive' && e.status === 404) return uploadRemote(null, stateObj, accessToken);
+    throw e;
+  }
+  return id;
+}
+
+/* ---------- Синхронизация ---------- */
+
+async function getToken(){
+  if (token && Date.now() < tokenExpiresAt - 30000) return token;
+  if (!navigator.onLine) throw { code: 'offline' };
+  if (needsReauth) throw { code: 'interaction_required' };
+  if (!gisReady) {
+    await loadGis();
+    if (!navigator.onLine) throw { code: 'offline' };
+  }
+  var cfg = { prompt: '' };
+  if (profile && profile.email) cfg.login_hint = profile.email;
+  var resp = await requestToken(cfg, 15000);
+  acceptToken(resp);
+  return token;
+}
+
+function handleSyncError(err){
+  var code = errorCode(err);
+  dirty = true;
+  if (code === 'offline' || (code === 'network' && !navigator.onLine)) { setUi('offline'); return; }
+  if (code === 'unauthorized' || isInteractionError(code) || code === 'popup_failed_to_open' ||
+      code === 'popup_closed' || code === 'popup_closed_by_user' || code === 'access_denied' || code === 'scope_denied') {
+    token = ''; tokenExpiresAt = 0;
+    needsReauth = true;
+    setUi('auth', code === 'scope_denied' || code === 'access_denied' ? describeError(err) : (code === 'popup_closed_by_user' || code === 'popup_closed' || code === 'timeout' ? 'Не удалось продлить вход в Google. Нажмите «Войти снова».' : ''));
+    return;
+  }
+  setUi('error', 'Не удалось синхронизировать: ' + describeError(err));
+}
+
+async function syncNow(opts){
+  opts = opts || {};
+  if (!profile) return false;
+  if (!currentClientId()) { setUi('error', 'Вход через Google не настроен: не указан Client ID.'); return false; }
+  if (!navigator.onLine) { setUi('offline'); return false; }
+  if (syncing) { queued = true; return false; }
+  if (syncTimer) { clearTimeout(syncTimer); syncTimer = 0; }
+  var gen = syncGen, actx = profile;
+  syncing = true; queued = false;
+  setUi('syncing');
+  var ok = false;
+  try {
+    var tok = await getToken();
+    if (gen !== syncGen) return false;
+    var file = await findRemoteFile(tok);
+    if (gen !== syncGen) return false;
+    var remote = fresh(), remoteValid = true;
+    if (file) {
+      var dl = await downloadRemote(file.id, tok);
+      if (gen !== syncGen) return false;
+      remote = dl.state; remoteValid = dl.valid;
+    }
+    var merged = mergeStates(state, remote);
+    var changed = !statesEqual(merged, state);
+    if (changed) { state = merged; persistLocal(); }
+    var mustUpload = !file || !remoteValid || !statesEqual(merged, remote);
+    if (mustUpload) {
+      await uploadRemote(file ? file.id : null, merged, tok);
+      if (gen !== syncGen) return false;
+    }
+    lastSyncedAt = Date.now();
+    safeSet(LAST_SYNC_PREFIX + actx.sub, String(lastSyncedAt));
+    dirty = queued;
+    ok = true;
+    if (changed && !session && view !== 'account') render();
+    return true;
+  } catch (err) {
+    if (gen !== syncGen) return false;
+    handleSyncError(err);
+    return false;
+  } finally {
+    if (gen === syncGen) {
+      syncing = false;
+      if (ok) {
+        if (queued) {
+          queued = false;
+          setUi('syncing');
+          setTimeout(function(){
+            if (gen === syncGen && profile && navigator.onLine && !needsReauth) syncNow({ auto: true });
+          }, 40);
+        } else {
+          setUi('synced');
+        }
+      }
+      refreshAccountView();
+    }
+  }
+}
+
+function onProgressChanged(){
+  if (!profile) return;
+  dirty = true;
+  if (syncing) queued = true;
+  if (!navigator.onLine) {
+    if (uiState !== 'syncing' && uiState !== 'offline') setUi('offline');
+    return;
+  }
+  if (needsReauth) {
+    if (uiState !== 'auth') setUi('auth');
+    return;
+  }
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(function(){
+    syncTimer = 0;
+    if (profile && navigator.onLine && !needsReauth) syncNow({ auto: true });
+  }, 900);
+}
+
+function manualSync(){
+  if (!profile) return;
+  if (!navigator.onLine) { setUi('offline'); return; }
+  if (!currentClientId()) { setUi('error', 'Вход через Google не настроен: не указан Client ID.'); return; }
+  syncNow({ manual: true });
+}
+
+function activateAccount(prof){
+  var prev = profile;
+  if (prev) persistLocal();
+  var key = accountKey(prof.sub);
+  var base = loadRawState(key);
+  if (!base) {
+    var owner = safeGet(CLAIM_KEY);
+    if (!owner || owner === prof.sub) {
+      base = loadRawState(KEY) || fresh();
+      safeSet(CLAIM_KEY, prof.sub);
+    } else {
+      base = fresh();
+    }
+  }
+  profile = prof;
+  safeSet(ACCOUNT_KEY, JSON.stringify(prof));
+  storageKey = key;
+  state = base;
+  lastSyncedAt = Number(safeGet(LAST_SYNC_PREFIX + prof.sub)) || 0;
+  needsReauth = false;
+  dirty = true; queued = false; authorizing = false;
+  uiState = 'idle'; uiMessage = '';
+  persistLocal();
+  updateNavAccount();
+  if (view === 'account') accountUI(); else render();
+  syncNow({});
+}
+
+async function signOut(){
+  if (profile && dirty && navigator.onLine && !needsReauth && token && Date.now() < tokenExpiresAt - 5000 && !syncing) {
+    try { await syncNow({ auto: true }); } catch (e) {}
+  }
+  syncGen++;
+  if (syncTimer) { clearTimeout(syncTimer); syncTimer = 0; }
+  syncing = false; queued = false; authorizing = false;
+  profile = null; token = ''; tokenExpiresAt = 0;
+  needsReauth = false; dirty = false; lastSyncedAt = 0;
+  uiState = 'idle'; uiMessage = '';
+  safeRemove(ACCOUNT_KEY);
+  storageKey = KEY;
+  state = loadRawState(KEY) || fresh();
+  updateNavAccount();
+  render();
+}
+
+/* ---------- Интерфейс ---------- */
+
+function setUi(stateName, message){
+  uiState = stateName;
+  uiMessage = message || '';
+  refreshAccountView();
+}
+
+function refreshAccountView(){
+  updateNavAccount();
+  if (view === 'account') accountUI();
+}
+
+function updateNavAccount(){
+  var btn = document.getElementById('accountNav');
+  if (!btn) return;
+  if (profile) {
+    btn.innerHTML = (profile.picture ? '<img class="nav-avatar" src="' + esc(profile.picture) + '" alt="" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">' : '') +
+      '<span class="nav-name">' + esc(profile.name) + '</span>';
+    btn.title = 'Аккаунт Google: ' + profile.email;
+  } else {
+    btn.textContent = 'Войти';
+    btn.title = 'Войти через Google и синхронизировать прогресс';
+  }
+}
+
+function formatTime(ts){
+  try {
+    var d = new Date(ts), now = new Date();
+    var time = d.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    if (d.toDateString() === now.toDateString()) return 'сегодня, ' + time;
+    return d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' }) + ', ' + time;
+  } catch (e) { return ''; }
+}
+
+function syncStatusInfo(){
+  if (uiState === 'syncing') return { cls: 'busy', text: 'Синхронизация…' };
+  if (uiState === 'synced') return { cls: 'ok', text: 'Сохранено в Google-аккаунте' + (lastSyncedAt ? ' · ' + formatTime(lastSyncedAt) : '') };
+  if (uiState === 'offline') return { cls: 'busy', text: uiMessage || 'Нет сети — прогресс сохранён на устройстве и синхронизируется, когда появится интернет.' };
+  if (uiState === 'auth') return { cls: 'err', text: uiMessage || 'Нужно снова войти в Google, чтобы синхронизировать прогресс.' };
+  if (uiState === 'error') return { cls: 'err', text: uiMessage || 'Не удалось синхронизировать прогресс.' };
+  if (uiState === 'authorizing') return { cls: 'busy', text: 'Выберите аккаунт в окне Google…' };
+  if (uiState === 'loading') return { cls: 'busy', text: 'Загрузка Google Sign-In…' };
+  return { cls: '', text: dirty ? 'Ожидание синхронизации…' : 'Готово к синхронизации' };
+}
+
+function setupBoxHtml(){
+  return '<div class="setup-box">' +
+    '<h3>Вход через Google ещё не подключён</h3>' +
+    '<p style="margin:0 0 8px">Чтобы включить вход, владельцу сайта нужно один раз указать публичный OAuth Client ID (это не секрет).</p>' +
+    '<details><summary>Как получить Client ID</summary><ol>' +
+    '<li>Откройте <b>console.cloud.google.com</b> и создайте проект.</li>' +
+    '<li>В разделе <b>APIs &amp; Services → Library</b> включите <b>Google Drive API</b>.</li>' +
+    '<li>В <b>OAuth consent screen</b> выберите External, заполните название и email, добавьте scope <code>https://www.googleapis.com/auth/drive.appdata</code> и опубликуйте приложение (<b>Publish app</b>).</li>' +
+    '<li>В <b>Credentials → Create credentials → OAuth client ID</b> выберите <b>Web application</b> и добавьте <b>Authorized JavaScript origin</b>: <code>https://gordeyivanov.github.io</code> (без пути и слэша в конце).</li>' +
+    '<li>Скопируйте Client ID вида <code>1234567890-xxxx.apps.googleusercontent.com</code> и вставьте ниже.</li>' +
+    '</ol></details>' +
+    '<div class="setup-input"><input id="clientIdInput" type="text" autocomplete="off" spellcheck="false" placeholder="1234567890-xxxx.apps.googleusercontent.com" aria-label="Google OAuth Client ID"><button class="btn" id="saveClientId" type="button">Сохранить Client ID</button></div>' +
+    '<p class="small" id="clientIdNote" role="status" style="margin:8px 0 0">Client ID можно также вписать прямо в index.html в переменную GOOGLE_CLIENT_ID. Для локальной проверки добавьте в Authorized JavaScript origins адрес, на котором открываете сайт (например, http://localhost:8000).</p>' +
+    '</div>';
+}
+
+function saveClientIdFromInput(){
+  var input = document.getElementById('clientIdInput');
+  if (!input) return;
+  var v = input.value.trim();
+  var note = document.getElementById('clientIdNote');
+  if (!isValidClientId(v)) {
+    if (note) note.textContent = 'Это не похоже на Client ID: строка должна заканчиваться на .apps.googleusercontent.com';
+    return;
+  }
+  safeSet(CLIENT_ID_KEY, v);
+  uiState = 'idle'; uiMessage = ''; gisError = false;
+  accountUI();
+  preloadGis();
+}
+
+function accountUI(){
+  var id = currentClientId();
+
+  if (!profile) {
+    var online = navigator.onLine;
+    var busy = authorizing || uiState === 'loading' || (!!gisPromise && !gisReady);
+    var action = '';
+    if (!id) {
+      action = setupBoxHtml();
+    } else {
+      var label = authorizing ? 'Выберите аккаунт в окне Google…' : (busy ? 'Загрузка Google…' : 'Войти через Google');
+      action = '<button class="google-btn" id="googleSignIn" type="button"' + (busy ? ' disabled' : '') + '>' + G_ICON + '<span>' + esc(label) + '</span></button>';
+    }
+    var note = '';
+    if (!online) note = 'Сейчас нет интернета — вход через Google станет доступен, когда появится подключение.';
+    else if (uiState === 'error' || uiState === 'idle') note = uiMessage || '';
+    else if (uiState === 'offline') note = uiMessage || 'Нет подключения к интернету.';
+    if (online && gisError && !gisPromise && id && uiState !== 'error') note = 'Не удалось загрузить Google Sign-In. Проверьте интернет или отключите блокировщик.';
+
+    app.innerHTML = '<h1>Аккаунт</h1>' +
+      '<section class="panel">' +
+        '<div class="account-head"><span class="g-icon">' + G_ICON + '</span><div><h2>Вход через Google</h2>' +
+        '<p class="muted" style="margin:6px 0 0">Войдите в Google-аккаунт — прогресс будет сохраняться в нём и синхронизироваться между устройствами. Без входа прогресс, как и раньше, хранится только в этом браузере.</p></div></div>' +
+        (id ? '<div style="margin-top:16px">' + action + '</div>' : action) +
+        '<p class="small account-note" id="signInNote" role="status"' + (note ? '' : ' hidden') + '>' + esc(note) + '</p>' +
+        '<ul class="account-points">' +
+          '<li>Ответы, серии повторений и статистика</li>' +
+          '<li>Отметки «Знаю» и «Мой список»</li>' +
+          '<li>Прогресс лежит в служебной папке приложения на вашем Google Диске и не виден другим пользователям</li>' +
+          '<li>Офлайн сайт работает как раньше — изменения синхронизируются, когда появится интернет</li>' +
+        '</ul>' +
+      '</section>';
+
+    var gbtn = document.getElementById('googleSignIn');
+    if (gbtn) gbtn.onclick = startSignIn;
+    var saveBtn = document.getElementById('saveClientId');
+    if (saveBtn) saveBtn.onclick = saveClientIdFromInput;
+    var cinput = document.getElementById('clientIdInput');
+    if (cinput) cinput.onkeydown = function(e){ if (e.key === 'Enter') { e.preventDefault(); saveClientIdFromInput(); } };
+    return;
+  }
+
+  var st = syncStatusInfo();
+  var initial = String(profile.name || profile.email || 'G').trim().charAt(0).toUpperCase() || 'G';
+  var avatar = profile.picture
+    ? '<span class="avatar-wrap"><span class="avatar avatar-fallback">' + esc(initial) + '</span><img class="avatar avatar-img" src="' + esc(profile.picture) + '" alt="" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'"></span>'
+    : '<span class="avatar avatar-fallback">' + esc(initial) + '</span>';
+  var gisLoadingForAuth = !!id && navigator.onLine && !gisReady && !!gisPromise;
+  var reauthMode = needsReauth || uiState === 'auth';
+  var btnHtml;
+  if (reauthMode) {
+    var busyAuth = authorizing || gisLoadingForAuth;
+    btnHtml = '<button class="btn" id="syncNow" type="button"' + (busyAuth ? ' disabled' : '') + '>' +
+      (authorizing ? 'Выберите аккаунт в окне Google…' : (gisLoadingForAuth ? 'Загрузка Google…' : 'Войти снова')) + '</button>';
+  } else {
+    var busySync = syncing || uiState === 'syncing' || uiState === 'authorizing' || uiState === 'loading';
+    btnHtml = '<button class="btn' + (uiState === 'synced' || uiState === 'offline' ? ' secondary' : '') + '" id="syncNow" type="button"' + (busySync ? ' disabled' : '') + '>' +
+      (busySync ? 'Синхронизация…' : (uiState === 'error' ? 'Повторить' : 'Синхронизировать')) + '</button>';
+  }
+  var knownLessons = lessons.filter(isKnown).length;
+  var mastered = all.filter(function(q){ return rev(q).streak >= 4; }).length;
+  var accuracy = state.attempted ? Math.round(100 * state.correct / state.attempted) + '%' : '—';
+
+  app.innerHTML = '<h1>Аккаунт</h1>' +
+    '<section class="panel">' +
+      '<div class="account-profile">' + avatar +
+        '<div class="who"><strong>' + esc(profile.name) + '</strong><span class="muted">' + esc(profile.email) + '</span></div>' +
+        '<button class="btn secondary" id="signOut" type="button">Выйти</button>' +
+      '</div>' +
+      '<div class="sync-row">' +
+        '<div class="sync-status"><span class="sync-dot ' + st.cls + '" aria-hidden="true"></span><span id="syncText">' + esc(st.text) + '</span></div>' +
+        btnHtml +
+      '</div>' +
+      '<p class="small" style="margin:12px 0 0">Прогресс автоматически сохраняется в вашем Google-аккаунте (служебная папка приложения на Google Диске, скрытая от обычных файлов). На другом устройстве войдите в тот же аккаунт — прогресс объединится.</p>' +
+    '</section>' +
+    '<section class="panel"><h2>Прогресс в аккаунте</h2><div class="stat-grid">' +
+      '<div class="stat"><strong>' + knownLessons + ' / 34</strong><span class="meta">Тем освоено</span></div>' +
+      '<div class="stat"><strong>' + mastered + ' / 102</strong><span class="meta">Заданий освоено</span></div>' +
+      '<div class="stat"><strong>' + accuracy + '</strong><span class="meta">Точность</span></div>' +
+    '</div></section>' +
+    '<section class="panel"><h2>Что синхронизируется</h2><ul class="account-points">' +
+      '<li>Ответы, серии повторений и статистика по каждому заданию</li>' +
+      '<li>Отметки «Знаю» и «Мой список»</li>' +
+      '<li>При расхождении данных с двух устройств сохраняется более свежий вариант по каждому заданию</li>' +
+    '</ul></section>';
+
+  var so = document.getElementById('signOut');
+  if (so) so.onclick = function(){
+    if (so.disabled) return;
+    so.disabled = true;
+    so.textContent = 'Выходим…';
+    signOut();
+  };
+  var sn = document.getElementById('syncNow');
+  if (sn) sn.onclick = function(){
+    if (reauthMode) startSignIn();
+    else manualSync();
+  };
+}
+
+/* ---------- События и запуск ---------- */
+
+function onViewChange(){
+  updateNavAccount();
+  if (view !== 'account') return;
+  if (!currentClientId()) return;
+  if (navigator.onLine && !gisReady && !gisPromise) preloadGis();
+  if (!profile) return;
+  if (!navigator.onLine) {
+    if (uiState !== 'syncing' && uiState !== 'offline') setUi('offline');
+    return;
+  }
+  if (needsReauth) return;
+  if (!syncing && !syncTimer && uiState !== 'authorizing' && uiState !== 'loading' &&
+      (dirty || Date.now() - lastSyncedAt > 15000)) {
+    syncNow({ auto: true });
+  }
+}
+
+function bindEvents(){
+  window.addEventListener('online', function(){
+    if (!profile) {
+      if (uiState === 'offline') { uiState = 'idle'; uiMessage = ''; }
+      if (view === 'account') { refreshAccountView(); preloadGis(); }
+      return;
+    }
+    if (needsReauth) { refreshAccountView(); return; }
+    if (view === 'account' && !gisReady) preloadGis();
+    syncNow({ auto: true });
+  });
+  window.addEventListener('offline', function(){
+    if (!profile) { if (view === 'account') refreshAccountView(); return; }
+    if (uiState !== 'syncing') setUi('offline');
+  });
+  document.addEventListener('visibilitychange', function(){
+    if (document.visibilityState !== 'visible' || !profile || !navigator.onLine || needsReauth || syncing) return;
+    if (dirty || uiState === 'error' || uiState === 'offline' || Date.now() - lastSyncedAt > 60000) syncNow({ auto: true });
+  });
+}
+
+function init(){
+  bindEvents();
+  var saved = loadSavedProfile();
+  if (saved) {
+    profile = saved;
+    storageKey = accountKey(saved.sub);
+    state = loadRawState(storageKey) || fresh();
+    lastSyncedAt = Number(safeGet(LAST_SYNC_PREFIX + saved.sub)) || 0;
+    if (!navigator.onLine) uiState = 'offline';
+    updateNavAccount();
+    render();
+    if (navigator.onLine) {
+      setTimeout(function(){
+        if (profile && navigator.onLine && !needsReauth) syncNow({ auto: true });
+      }, 150);
+    }
+  } else {
+    updateNavAccount();
+  }
+}
+
+window.accountUI = accountUI;
+window.GSCloud = {
+  onProgressChanged: onProgressChanged,
+  onViewChange: onViewChange,
+  signOut: signOut,
+  signIn: startSignIn,
+  syncNow: syncNow
+};
+init();
+
+})();
 </script>
 <script>
 (function(){
